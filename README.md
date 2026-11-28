@@ -1,4 +1,4 @@
-# cinebladi
+# CineBLADI
 
 A new Flutter project.
 
