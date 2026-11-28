@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020033443154",
+    "project_id": "cinebladi",
+    "storage_bucket": "cinebladi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020033443154:android:2193eed7d38eef88b0c68b",
+        "android_client_info": {
+          "package_name": "com.example.cinebladi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9so9XeqCQuGhDx8swfjgvKdUCM8pFszE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
